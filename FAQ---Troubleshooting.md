@@ -72,7 +72,9 @@ Then in your configuration:
 `config.yaml`
 
 ```yaml
-serializer: 'upperjson'```
+serializer: 'upperjson'
+```
+
 
 ## How do you recommend doing monitoring?
 
